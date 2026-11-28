@@ -1,6 +1,6 @@
 # Jin's Dining List — snapshot 2026-11-28
 
-_Auto-exported from Supabase, refreshed nightly. 467 visited · 204 to try · 8.1 avg · 761 total._
+_Auto-exported from Supabase, refreshed nightly. 467 visited · 205 to try · 8.1 avg · 762 total._
 
 Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · ♥ = would return / favourite · [closed] = permanently closed.
 
@@ -896,7 +896,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 
 - **Restaurante Palomeque** — Tapas — 8.5
 
-## Want to try (204)
+## Want to try (205)
 
 ### Singapore
 
@@ -907,6 +907,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **808** — Asian
 - **Alani** — Bakery
 - **AO Restaurant** — Modern Japanese
+- **Aro** — 
 - **Ayasofya** — Turkish
 - **Bae Sik Dang** — Korean BBQ
 - **Ban lan** — Chinese

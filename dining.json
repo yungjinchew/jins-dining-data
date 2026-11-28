@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T01:15:28.771Z",
+  "generated_at": "2026-11-28T23:28:50.823Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 467,
-    "want_to_try": 204,
+    "want_to_try": 205,
     "avg_rating": 8.1,
-    "total": 761
+    "total": 762
   },
   "restaurants": [
     {
@@ -695,6 +695,21 @@
       "michelin_stars": 0,
       "michelin_verified": false,
       "google_rating": 4.3,
+      "price_level": null,
+      "favourite": false
+    },
+    {
+      "name": "Aro",
+      "cuisine": "",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "",
+      "rating": null,
+      "status": "want-to-try",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": null,
       "price_level": null,
       "favourite": false
     },
