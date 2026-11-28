@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T01:35:28.848Z",
+  "generated_at": "2026-11-28T01:15:28.771Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 467,
@@ -11419,7 +11419,7 @@
       "michelin_type": "star",
       "michelin_stars": 2,
       "michelin_verified": true,
-      "google_rating": 3.7,
+      "google_rating": 3.8,
       "price_level": 4,
       "favourite": false
     }
