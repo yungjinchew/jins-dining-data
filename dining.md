@@ -1,6 +1,6 @@
-# Jin's Dining List — snapshot 2026-11-28
+# Jin's Dining List — snapshot 2026-11-29
 
-_Auto-exported from Supabase, refreshed nightly. 467 visited · 205 to try · 8.1 avg · 762 total._
+_Auto-exported from Supabase, refreshed nightly. 480 visited · 205 to try · 8.1 avg · 775 total._
 
 Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · ♥ = would return / favourite · [closed] = permanently closed.
 
@@ -687,6 +687,22 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 
 ## Overseas — by city
 
+### Chiang Mai
+
+- **Run Ga Run (Kombucha) house** — Kombucha café — 10
+- **PARI-** — Thai-Japanese izakaya — 9.5
+- **Baan Landai Fine Thai Cuisine** — Fine Thai — 8.5
+- **Bodhi Terrace** — Thai (riverside) — 8.5
+- **Kalm Kitchen** — Thai home-style — 8.5
+- **KanVela Craft Chocolate** — Craft chocolate café — 8.5
+- **Khao Soi Khun Yai** — Northern Thai / Khao soi — 8.5
+- **MAI The Sky Bar** — Bar / Cocktails (rooftop) — 8.5
+- **Belén by Paulo Airaudo** — Contemporary European tasting menu — 8.3
+- **Brewginning Coffee** — Coffee — 8
+- **Gladwell Cocktail Bar** — Bar / Cocktails — 8
+- **CHOW CHOW Thai Contemporary Kitchen** — Contemporary Thai — 7.8
+- **Lung Khajohn Wat Ket** — Thai snacks (khanom) — 7.5
+
 ### Bangkok
 
 - **Baan Tepa Culinary Space** ★★ ♥ — Thai — 9.8
@@ -1113,6 +1129,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 
 | My /10 | Restaurant | Cuisine | Where |
 |---|---|---|---|
+| 10 | Run Ga Run (Kombucha) house | Kombucha café | Chiang Mai |
 | 9.8 | Andre | French | Orchard |
 | 9.8 | Baan Tepa Culinary Space ★★ ♥ | Thai | Bangkok |
 | 9.8 | Crony ★★ ♥ | French | Tokyo |
@@ -1135,6 +1152,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 | 9.5 | Logy ★★ ♥ | Asian Contemporary | Taipei |
 | 9.5 | Ma Cuisine ★ ♥ | French Wine Bar | CBD |
 | 9.5 | Meta ★★ | French-Asian | Keong Saik |
+| 9.5 | PARI- | Thai-Japanese izakaya | Chiang Mai |
 | 9.5 | Sühring ★★★ | German | Bangkok |
 | 9.5 | Sushi Kimura Plus ★ ♥ | Japanese | Orchard |
 | 9.5 | Thevar ★★ | Indian | Keong Saik |
