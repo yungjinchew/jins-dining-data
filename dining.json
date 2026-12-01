@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:50:19.923Z",
+  "generated_at": "2026-12-01T08:25:41.842Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 480,
@@ -1536,6 +1536,21 @@
       "michelin_verified": false,
       "google_rating": 4.3,
       "price_level": 1,
+      "favourite": false
+    },
+    {
+      "name": "Inddee",
+      "cuisine": "Indian",
+      "country": "Thailand",
+      "city": "Bangkok",
+      "area": "Ari",
+      "rating": 9.5,
+      "status": "visited",
+      "michelin_type": "star",
+      "michelin_stars": 2,
+      "michelin_verified": true,
+      "google_rating": 4.8,
+      "price_level": 4,
       "favourite": false
     },
     {
@@ -3501,21 +3516,6 @@
       "michelin_verified": false,
       "google_rating": 4.7,
       "price_level": null,
-      "favourite": false
-    },
-    {
-      "name": "Inddee",
-      "cuisine": "Indian",
-      "country": "Thailand",
-      "city": "Bangkok",
-      "area": "Ari",
-      "rating": 9.5,
-      "status": "visited",
-      "michelin_type": "star",
-      "michelin_stars": 2,
-      "michelin_verified": true,
-      "google_rating": 4.8,
-      "price_level": 4,
       "favourite": false
     },
     {
