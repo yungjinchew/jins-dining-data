@@ -1,6 +1,6 @@
-# Jin's Dining List — snapshot 2026-12-02
+# Jin's Dining List — snapshot 2026-12-03
 
-_Auto-exported from Supabase, refreshed nightly. 480 visited · 205 to try · 8.1 avg · 775 total._
+_Auto-exported from Supabase, refreshed nightly. 480 visited · 208 to try · 8.1 avg · 778 total._
 
 Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · ♥ = would return / favourite · [closed] = permanently closed.
 
@@ -912,7 +912,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 
 - **Restaurante Palomeque** — Tapas — 8.5
 
-## Want to try (205)
+## Want to try (208)
 
 ### Singapore
 
@@ -944,6 +944,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Chooby Pizza** — Pizza
 - **Cloudstreet** ★★ — Modern European
 - **Club Rangoon** — Burmese
+- **Cudito** — Modern Latin: street food by day, plates by night
 - **Cudo** — Latin American
 - **Dusk Restaurant** — European
 - **Fleurette** — Modern European
@@ -997,9 +998,11 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Noor** — Mediterranean
 - **Numb** — Chinese
 - **Nutmeg & Clove** — Bar / Cocktails
+- **o/sio** — Japanese-Italian pasta, charcoal grill, sharing plates (Tokyo import)
 - **Offtrack** — Bar / Cocktails
 - **Omakase at Stevens** ★ — Japanese
 - **Origin Bar** — Bar / Cocktails
+- **Osteria DaSu** — Italian with Korean accents, handmade pasta
 - **Pasta J** — Pasta/Steak
 - **Permata Singapore** — Malay
 - **Petra** — 

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T14:58:17.581Z",
+  "generated_at": "2026-12-03T19:23:33.270Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 480,
-    "want_to_try": 205,
+    "want_to_try": 208,
     "avg_rating": 8.1,
-    "total": 775
+    "total": 778
   },
   "restaurants": [
     {
@@ -1689,6 +1689,21 @@
       "favourite": false
     },
     {
+      "name": "Osteria DaSu",
+      "cuisine": "Italian with Korean accents, handmade pasta",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "Telok Ayer",
+      "rating": null,
+      "status": "want-to-try",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.6,
+      "price_level": null,
+      "favourite": false
+    },
+    {
       "name": "Le Chasseur",
       "cuisine": "Claypot Rice",
       "country": "Singapore",
@@ -1790,6 +1805,21 @@
       "michelin_stars": 0,
       "michelin_verified": false,
       "google_rating": 4.4,
+      "price_level": null,
+      "favourite": false
+    },
+    {
+      "name": "o/sio",
+      "cuisine": "Japanese-Italian pasta, charcoal grill, sharing plates (Tokyo import)",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "Tanjong Pagar",
+      "rating": null,
+      "status": "want-to-try",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.6,
       "price_level": null,
       "favourite": false
     },
@@ -2015,6 +2045,21 @@
       "michelin_stars": 2,
       "michelin_verified": true,
       "google_rating": 4.6,
+      "price_level": null,
+      "favourite": false
+    },
+    {
+      "name": "Cudito",
+      "cuisine": "Modern Latin: street food by day, plates by night",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "Amoy St",
+      "rating": null,
+      "status": "want-to-try",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.9,
       "price_level": null,
       "favourite": false
     },
