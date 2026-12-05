@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:23:33.270Z",
+  "generated_at": "2026-12-05T00:45:42.791Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 480,
@@ -2409,6 +2409,21 @@
       "favourite": false
     },
     {
+      "name": "Katsu by Kyu",
+      "cuisine": "Tonkatsu",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "CBD",
+      "rating": null,
+      "status": "want-to-try",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.7,
+      "price_level": 2,
+      "favourite": false
+    },
+    {
       "name": "Odem",
       "cuisine": "Korean Makgeolli Bar",
       "country": "Singapore",
@@ -2586,21 +2601,6 @@
       "michelin_verified": false,
       "google_rating": 4.6,
       "price_level": 2,
-      "favourite": false
-    },
-    {
-      "name": "Firangi Superstar",
-      "cuisine": "Indian",
-      "country": "Singapore",
-      "city": "Singapore",
-      "area": "Craig Road",
-      "rating": 9.2,
-      "status": "visited",
-      "michelin_type": null,
-      "michelin_stars": 0,
-      "michelin_verified": false,
-      "google_rating": 4.5,
-      "price_level": null,
       "favourite": false
     },
     {
@@ -3967,6 +3967,21 @@
       "google_rating": 4.6,
       "price_level": null,
       "favourite": false
+    },
+    {
+      "name": "Firangi Superstar",
+      "cuisine": "Indian",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "Craig Road",
+      "rating": 9.2,
+      "status": "visited",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.5,
+      "price_level": 4,
+      "favourite": true
     },
     {
       "name": "Chip Bee Bistro",
@@ -8916,21 +8931,6 @@
       "michelin_verified": false,
       "google_rating": 4.6,
       "price_level": 3,
-      "favourite": false
-    },
-    {
-      "name": "Katsu by Kyu",
-      "cuisine": "Tonkatsu",
-      "country": "Singapore",
-      "city": "Singapore",
-      "area": "CBD",
-      "rating": null,
-      "status": "want-to-try",
-      "michelin_type": null,
-      "michelin_stars": 0,
-      "michelin_verified": false,
-      "google_rating": 4.3,
-      "price_level": 2,
       "favourite": false
     },
     {

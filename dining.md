@@ -1,10 +1,10 @@
-# Jin's Dining List — snapshot 2026-12-03
+# Jin's Dining List — snapshot 2026-12-05
 
 _Auto-exported from Supabase, refreshed nightly. 480 visited · 208 to try · 8.1 avg · 778 total._
 
 Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · ♥ = would return / favourite · [closed] = permanently closed.
 
-## Favourites (47)
+## Favourites (48)
 
 ### Singapore
 
@@ -15,6 +15,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Hamamoto** ★ ♥ — Japanese — 9.5
 - **Ma Cuisine** ★ ♥ — French Wine Bar — 9.5
 - **Sushi Kimura Plus** ★ ♥ — Japanese — 9.5
+- **Firangi Superstar** ♥ — Indian — 9.2
 - **La Bottega Enoteca** ♥ — Pizza/Italian — 9.2
 - **Hearth** ♥ — Izakaya — 9.1
 - **Black Pearl** ♥ — Chinese Yue — 9
@@ -322,7 +323,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 
 ### Craig Road
 
-- **Firangi Superstar** — Indian — 9.2
+- **Firangi Superstar** ♥ — Indian — 9.2
 - **Hearth** ♥ — Izakaya — 9.1
 - **Griglia Open Fire Kitchen** — Italian — 8.8
 - *Twins Korean Restaurant [closed] — Korean Fried Chicken — 8*
@@ -1168,7 +1169,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 | 9.2 | Asakusa Imahan ♥ | Sukiyaki | Tokyo |
 | 9.2 | Born and Bred | Korean Steakhouse | Seoul |
 | 9.2 | Carlitos | Spanish | Joo Chiat |
-| 9.2 | Firangi Superstar | Indian | Craig Road |
+| 9.2 | Firangi Superstar ♥ | Indian | Craig Road |
 | 9.2 | iODE ♥ | French | Bangkok |
 | 9.2 | La Bottega Enoteca ♥ | Pizza/Italian | Joo Chiat |
 | 9.2 | La Lloreria ♥ | Tapas | Madrid |
