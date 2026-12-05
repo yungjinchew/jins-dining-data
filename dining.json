@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T00:45:42.791Z",
+  "generated_at": "2026-12-05T23:55:00.771Z",
   "source": "Supabase (restaurants)",
   "summary": {
-    "visited": 480,
-    "want_to_try": 208,
+    "visited": 481,
+    "want_to_try": 207,
     "avg_rating": 8.1,
     "total": 778
   },
@@ -2406,21 +2406,6 @@
       "michelin_verified": false,
       "google_rating": 4.8,
       "price_level": null,
-      "favourite": false
-    },
-    {
-      "name": "Katsu by Kyu",
-      "cuisine": "Tonkatsu",
-      "country": "Singapore",
-      "city": "Singapore",
-      "area": "CBD",
-      "rating": null,
-      "status": "want-to-try",
-      "michelin_type": null,
-      "michelin_stars": 0,
-      "michelin_verified": false,
-      "google_rating": 4.7,
-      "price_level": 2,
       "favourite": false
     },
     {
@@ -6954,6 +6939,21 @@
       "favourite": false
     },
     {
+      "name": "Shin Katsu",
+      "cuisine": "Tonkatsu",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "Tanjong Pagar",
+      "rating": 8.5,
+      "status": "visited",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.6,
+      "price_level": 2,
+      "favourite": true
+    },
+    {
       "name": "Casa Lola",
       "cuisine": "Spanish",
       "country": "Singapore",
@@ -8904,21 +8904,6 @@
       "favourite": false
     },
     {
-      "name": "Shin Katsu",
-      "cuisine": "Tonkatsu",
-      "country": "Singapore",
-      "city": "Singapore",
-      "area": "Tanjong Pagar",
-      "rating": 8.5,
-      "status": "visited",
-      "michelin_type": null,
-      "michelin_stars": 0,
-      "michelin_verified": false,
-      "google_rating": 4.6,
-      "price_level": 2,
-      "favourite": true
-    },
-    {
       "name": "Bistecca Steakhouse",
       "cuisine": "Steakhouse",
       "country": "Singapore",
@@ -9636,6 +9621,21 @@
       "michelin_verified": false,
       "google_rating": 4.3,
       "price_level": 3,
+      "favourite": false
+    },
+    {
+      "name": "Katsu by Kyu",
+      "cuisine": "Tonkatsu",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "CBD",
+      "rating": 7.5,
+      "status": "visited",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.7,
+      "price_level": 2,
       "favourite": false
     },
     {

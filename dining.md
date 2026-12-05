@@ -1,6 +1,6 @@
 # Jin's Dining List — snapshot 2026-12-05
 
-_Auto-exported from Supabase, refreshed nightly. 480 visited · 208 to try · 8.1 avg · 778 total._
+_Auto-exported from Supabase, refreshed nightly. 481 visited · 207 to try · 8.1 avg · 778 total._
 
 Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · ♥ = would return / favourite · [closed] = permanently closed.
 
@@ -211,6 +211,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Funan Weng Hor Fun** — Hor Fun — 7.5
 - *Grignoter by Justin Quek [closed] — Wine Bar — 7.5*
 - **Hattendo** — Japanese Bakery — 7.5
+- **Katsu by Kyu** — Tonkatsu — 7.5
 - *King Army Stew [closed] — Korean — 7.5*
 - **Labyrinth** ★ — Mod Singaporean — 7.5
 - **Maggie Joan's** — Mediterranean — 7.5
@@ -913,7 +914,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 
 - **Restaurante Palomeque** — Tapas — 8.5
 
-## Want to try (208)
+## Want to try (207)
 
 ### Singapore
 
@@ -970,7 +971,6 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Iru den** — Taiwanese
 - **Joong San** — Korean BBQ
 - **Kakushin** — Japanese Omakase
-- **Katsu by Kyu** — Tonkatsu
 - **Katsuya** — Tonkatsu
 - **Kazu Sami Yaki** — Japanese Yakitori
 - **Ki-sho** — Japanese
