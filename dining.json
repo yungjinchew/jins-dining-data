@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T23:55:00.771Z",
+  "generated_at": "2026-12-06T23:59:53.081Z",
   "source": "Supabase (restaurants)",
   "summary": {
-    "visited": 481,
-    "want_to_try": 207,
+    "visited": 482,
+    "want_to_try": 206,
     "avg_rating": 8.1,
     "total": 778
   },
@@ -1889,13 +1889,13 @@
       "country": "Singapore",
       "city": "Singapore",
       "area": "Orchard",
-      "rating": null,
-      "status": "want-to-try",
+      "rating": 7.5,
+      "status": "visited",
       "michelin_type": null,
       "michelin_stars": 0,
       "michelin_verified": false,
-      "google_rating": 4.8,
-      "price_level": 2,
+      "google_rating": 4.6,
+      "price_level": 3,
       "favourite": false
     },
     {

@@ -1,6 +1,6 @@
-# Jin's Dining List — snapshot 2026-12-05
+# Jin's Dining List — snapshot 2026-12-06
 
-_Auto-exported from Supabase, refreshed nightly. 481 visited · 207 to try · 8.1 avg · 778 total._
+_Auto-exported from Supabase, refreshed nightly. 482 visited · 206 to try · 8.1 avg · 778 total._
 
 Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · ♥ = would return / favourite · [closed] = permanently closed.
 
@@ -122,6 +122,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - *Saboten [closed] — Japanese Katsu — 8*
 - **Slainte Paragon** — Grill — 8
 - **Bebek Goreng Pak Ndut @Lucky Plaza** — Indonesian — 7.8
+- **AO Restaurant** — Modern Japanese — 7.5
 - **Apollon** — Izakaya — 7.5
 - **Bouillon Gavroche** — French — 7.5
 - **Cafe Quenino** — Contemporary Asian — 7.5
@@ -914,7 +915,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 
 - **Restaurante Palomeque** — Tapas — 8.5
 
-## Want to try (207)
+## Want to try (206)
 
 ### Singapore
 
@@ -924,7 +925,6 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **3 meals a day** — 
 - **808** — Asian
 - **Alani** — Bakery
-- **AO Restaurant** — Modern Japanese
 - **Aro** — 
 - **Ayasofya** — Turkish
 - **Bae Sik Dang** — Korean BBQ
