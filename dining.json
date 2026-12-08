@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T23:59:53.081Z",
+  "generated_at": "2026-12-08T06:01:06.853Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 482,
-    "want_to_try": 206,
+    "want_to_try": 207,
     "avg_rating": 8.1,
-    "total": 778
+    "total": 779
   },
   "restaurants": [
     {
@@ -1889,12 +1889,12 @@
       "country": "Singapore",
       "city": "Singapore",
       "area": "Orchard",
-      "rating": 7.5,
+      "rating": 7.8,
       "status": "visited",
       "michelin_type": null,
       "michelin_stars": 0,
       "michelin_verified": false,
-      "google_rating": 4.6,
+      "google_rating": 4.5,
       "price_level": 3,
       "favourite": false
     },
@@ -11061,6 +11061,21 @@
       "michelin_verified": false,
       "google_rating": 4.6,
       "price_level": 4,
+      "favourite": false
+    },
+    {
+      "name": "Puffy Bois Cocktails and Pizza",
+      "cuisine": "Italian",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "Outram",
+      "rating": null,
+      "status": "want-to-try",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.8,
+      "price_level": 2,
       "favourite": false
     },
     {
