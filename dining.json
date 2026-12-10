@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:29:00.716Z",
+  "generated_at": "2026-12-10T07:26:56.971Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 482,
@@ -771,21 +771,6 @@
       "michelin_verified": true,
       "google_rating": 4.2,
       "price_level": 2,
-      "favourite": false
-    },
-    {
-      "name": "Manhattan",
-      "cuisine": "Bar / Cocktails",
-      "country": "Singapore",
-      "city": "Singapore",
-      "area": "Orchard",
-      "rating": 9,
-      "status": "visited",
-      "michelin_type": null,
-      "michelin_stars": 0,
-      "michelin_verified": false,
-      "google_rating": 4.7,
-      "price_level": null,
       "favourite": false
     },
     {
@@ -11151,6 +11136,21 @@
       "michelin_verified": true,
       "google_rating": 4.6,
       "price_level": 4,
+      "favourite": false
+    },
+    {
+      "name": "Manhattan",
+      "cuisine": "Bar / Cocktails",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "Orchard",
+      "rating": 9,
+      "status": "visited",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.7,
+      "price_level": null,
       "favourite": false
     },
     {
