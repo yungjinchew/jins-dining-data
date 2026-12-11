@@ -1,4 +1,4 @@
-# Jin's Dining List — snapshot 2026-12-10
+# Jin's Dining List — snapshot 2026-12-11
 
 _Auto-exported from Supabase, refreshed nightly. 482 visited · 207 to try · 8.1 avg · 779 total._
 
