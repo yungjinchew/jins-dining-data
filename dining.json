@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:24:29.187Z",
+  "generated_at": "2026-12-14T07:31:13.688Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 482,
@@ -9309,21 +9309,6 @@
       "favourite": false
     },
     {
-      "name": "Side door",
-      "cuisine": "Café",
-      "country": "Singapore",
-      "city": "Singapore",
-      "area": "Outram",
-      "rating": null,
-      "status": "want-to-try",
-      "michelin_type": null,
-      "michelin_stars": 0,
-      "michelin_verified": false,
-      "google_rating": 4.6,
-      "price_level": null,
-      "favourite": false
-    },
-    {
       "name": "Crony",
       "cuisine": "French",
       "country": "Japan",
@@ -11391,6 +11376,21 @@
       "michelin_verified": true,
       "google_rating": 4.6,
       "price_level": null,
+      "favourite": false
+    },
+    {
+      "name": "Side door",
+      "cuisine": "Café",
+      "country": "Singapore",
+      "city": "Singapore",
+      "area": "Outram",
+      "rating": null,
+      "status": "want-to-try",
+      "michelin_type": null,
+      "michelin_stars": 0,
+      "michelin_verified": false,
+      "google_rating": 4.6,
+      "price_level": 3,
       "favourite": false
     },
     {
