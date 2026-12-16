@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:24:41.610Z",
+  "generated_at": "2026-12-16T23:52:32.776Z",
   "source": "Supabase (restaurants)",
   "summary": {
     "visited": 482,
@@ -142,6 +142,21 @@
       "google_rating": null,
       "price_level": null,
       "favourite": false
+    },
+    {
+      "name": "Desde 1911",
+      "cuisine": "Seafood",
+      "country": "Spain",
+      "city": "Madrid",
+      "area": "Moncloa - Aravaca",
+      "rating": 9.5,
+      "status": "visited",
+      "michelin_type": "star",
+      "michelin_stars": 1,
+      "michelin_verified": true,
+      "google_rating": 4.8,
+      "price_level": 4,
+      "favourite": true
     },
     {
       "name": "Beni",
@@ -5437,21 +5452,6 @@
       "google_rating": null,
       "price_level": null,
       "favourite": false
-    },
-    {
-      "name": "Desde 1911",
-      "cuisine": "Seafood",
-      "country": "Spain",
-      "city": "Madrid",
-      "area": "Moncloa - Aravaca",
-      "rating": 9.5,
-      "status": "visited",
-      "michelin_type": "star",
-      "michelin_stars": 1,
-      "michelin_verified": true,
-      "google_rating": 4.8,
-      "price_level": 4,
-      "favourite": true
     },
     {
       "name": "Cañete",
