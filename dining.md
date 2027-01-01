@@ -1,6 +1,6 @@
-# Jin's Dining List — snapshot 2026-12-31
+# Jin's Dining List — snapshot 2027-01-01
 
-_Auto-exported from Supabase, refreshed nightly. 482 visited · 207 to try · 8.1 avg · 779 total._
+_Auto-exported from Supabase, refreshed nightly. 522 visited · 207 to try · 8.1 avg · 820 total._
 
 Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · ♥ = would return / favourite · [closed] = permanently closed.
 
@@ -272,7 +272,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Ushidoki Wagyu Kaiseki** — Japanese Wagyu — 9
 - **Kafe Utu** — African — 8.8
 - **Restaurant Fiz** — Southeast Asian — 8.8
-- **Anju** — Modern Korean — 8.5
+- *Anju [closed] — Modern Korean — 8.5*
 - **Bonjour Ma Cuisine** — French Breakfast/Lunch — 8.5
 - *Ms. Maria & Mr. Singh [closed] — Indian+Mexican — 8.5*
 - **Shin Katsu** ♥ — Tonkatsu — 8.5
@@ -816,6 +816,43 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **MATA Tofu Pudding (山海豆花)** — Tofu Pudding / Dessert
 - **江記東門豆花 (Dongmen Jiang Ji Douhua)** — Tofu Pudding / Dessert
 
+### Thun
+
+- **Grottino Quai 66** — Italian / Flammkuchen — 9.5
+- **Restaurant Füürgässli** — Elevated Bernese Oberland — 9.5
+- **Brezelkönig** — Pretzels — 7.5
+- **Café & Rösterei Heer** — Coffee roaster — 7.5
+
+### Zandvoort
+
+- **Strandpaviljoen Thalassa** — Seafood / beach pavilion — 9.5
+
+### Zurich
+
+- **Josef** — Modern European sharing plates — 9.5
+- **Kindli** — Swiss classics — 8.5
+- **Sternen Grill** — Currywurst / sausage grill — 8
+- **Café Bar Odeon** — Grand café / breakfast — 7.5
+- **NEIGHBOR. Coffee** — Coffee — 7.5
+- **MOPS** — Coffee — 6
+
+### Amsterdam
+
+- **Vinkeles** — Contemporary French — 9.4
+- **Frens Haringhandel** — Herring stall — 9
+- **BunBun** — Bakery / cinnamon buns — 8.5
+- **MAX** — Modern Indonesian / rijsttafel — 8.5
+- **Zoldering** — Contemporary French — 8.5
+- **Rijsel** — French-Flemish rotisserie — 8
+- **Vishandel Centrum** — Fishmonger / herring — 8
+- **Winkel 43** — Café / apple pie — 8
+- **Lanskroon** — Bakery / stroopwafels — 7.8
+- **The Papeneiland** — Brown café / apple pie — 7.8
+- **Restaurant de Struisvogel** — Canal-house bistro — 7.5
+- **The Pancake Club** — Dutch pancakes / poffertjes — 7.5
+- **Lombardo's** — Burgers — 7
+- **Rijksmuseum Café** — Museum café — 7
+
 ### Osaka
 
 - **Bible Club** ♥ — Bar / Cocktails — 9.3
@@ -823,6 +860,14 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Tonkatsu KATSU Hana** ★ ♥ — Tonkatsu — 9
 - **Shokudo Akari** — Japanese Izakaya — 8.8
 - **Namba Okonomiyaki Ajinoya Honten** Bib — Okonomiyaki — 8
+
+### Strasbourg
+
+- **Madeleine** — Seasonal French bistro — 9.2
+- **Fink Stuebel** — Alsatian winstub — 9
+- **Le 1741** — Modern French tasting menu — 7.5
+- **Le Banquet des Sophistes** — Seasonal French — 7.5
+- **Maison Naegel** — Bakery / pâtisserie — 7.5
 
 ### Barcelona
 
@@ -839,6 +884,12 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Hakata Tempura NAGAOKA** — Tempura — 8.8
 - **Mizutaki Hamadaya Honten** — Chicken Hot Pot — 8.5
 - **Ramen Kanetora** — Ramen — 8
+
+### Geneva
+
+- **Fiskebar** — Nordic seafood — 9
+- **L'Artichaut** — French bistro — 8.8
+- **Pages & Sips** — Bookshop café — 7.5
 
 ### Kuala Lumpur
 
@@ -911,9 +962,35 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 - **Win Chang Beef Soup Anping Main Shop** — Beef Noodle Soup — 8
 - **府城食府正宗台南料理-安平總店** — Taiwanese — 7.5
 
+### Vevey
+
+- **Chez Bilia** — Kashmiri / Indian — 8.5
+- **An Arvor** — Breton crêperie — 7.5
+
 ### Zaragoza
 
 - **Restaurante Palomeque** — Tapas — 8.5
+
+### Bern
+
+- **Klösterli Weincafe** — Wine café — 8
+- **Friend or Foe** — Specialty coffee — 7.5
+
+### Colmar
+
+- **Les Racines** — Traditional Alsatian / French bistro — 8
+
+### Montreux
+
+- **La Brasserie J5** — Brasserie / Lake Geneva perch — 8
+
+### Eguisheim
+
+- **Le Thé au Citron** — Tea room — 7.5
+
+### Sélestat
+
+- **Pâtisserie Kamm** — Pâtisserie / tea room — 7.5
 
 ## Want to try (207)
 
@@ -1149,20 +1226,25 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 | 9.5 | Bar Cham ♥ | Bar / Cocktails | Seoul |
 | 9.5 | Desde 1911 ★ ♥ | Seafood | Madrid |
 | 9.5 | Estiatorio Milos ♥ | Greek | MBS |
+| 9.5 | Grottino Quai 66 | Italian / Flammkuchen | Thun |
 | 9.5 | Hachi ♥ | Japanese Omakase | CBD |
 | 9.5 | Hamamoto ★ ♥ | Japanese | Tanjong Pagar |
 | 9.5 | Inddee ★★ | Indian | Bangkok |
+| 9.5 | Josef | Modern European sharing plates | Zurich |
 | 9.5 | Jungsik Seoul ★★ | Modern Korean | Seoul |
 | 9.5 | Locavore NXT | Indonesian | Bali |
 | 9.5 | Logy ★★ ♥ | Asian Contemporary | Taipei |
 | 9.5 | Ma Cuisine ★ ♥ | French Wine Bar | CBD |
 | 9.5 | Meta ★★ | French-Asian | Keong Saik |
 | 9.5 | PARI- | Thai-Japanese izakaya | Chiang Mai |
+| 9.5 | Restaurant Füürgässli | Elevated Bernese Oberland | Thun |
+| 9.5 | Strandpaviljoen Thalassa | Seafood / beach pavilion | Zandvoort |
 | 9.5 | Sühring ★★★ | German | Bangkok |
 | 9.5 | Sushi Kimura Plus ★ ♥ | Japanese | Orchard |
 | 9.5 | Thevar ★★ | Indian | Keong Saik |
 | 9.5 | Vender Bar ♥ | Bar / Cocktails | Taichung |
 | 9.5 | 鲨 野村 のむら (Sushi Nomura) ♥ | Japanese Sushi | Taipei |
+| 9.4 | Vinkeles | Contemporary French | Amsterdam |
 | 9.3 | Bar Butler ♥ | Bar / Cocktails | Tokyo |
 | 9.3 | Bible Club ♥ | Bar / Cocktails | Osaka |
 | 9.3 | Burnt Ends ★ | Modern Australian BBQ | Keong Saik |
@@ -1175,6 +1257,7 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 | 9.2 | La Bottega Enoteca ♥ | Pizza/Italian | Joo Chiat |
 | 9.2 | La Lloreria ♥ | Tapas | Madrid |
 | 9.2 | Lerouy ★ | French | Telok Ayer |
+| 9.2 | Madeleine | Seasonal French bistro | Strasbourg |
 | 9.2 | Marguerite ★ | Modern European | Gardens by the Bay |
 | 9.2 | Ming Juan Lou (銘焕樓) | Cantonese Dim Sum (Michelin) | Taichung |
 | 9.2 | Rosemead | Californian | CBD |
@@ -1196,8 +1279,11 @@ Legend: **My /10** = personal score · ★/★★/★★★ = Michelin stars · 
 | 9 | Côte ♥ | Korean Steakhouse | CBD |
 | 9 | Dill | Scandinavian | Duxton |
 | 9 | DRIM Korean Steakhouse | Korean BBQ | Orchard |
+| 9 | Fink Stuebel | Alsatian winstub | Strasbourg |
 | 9 | Firefly Bar | Bar / Cocktails | Bangkok |
 | 9 | Fish and Bones | Korean Seafood | CBD |
+| 9 | Fiskebar | Nordic seafood | Geneva |
+| 9 | Frens Haringhandel | Herring stall | Amsterdam |
 | 9 | GINGER FARM kitchen at central wOrld ♥ | Thai | Bangkok |
 | 9 | Ginza Katsukami | Tonkatsu | Tokyo |
 | 9 | Gu:Um | Korean Steakhouse | Keong Saik |
